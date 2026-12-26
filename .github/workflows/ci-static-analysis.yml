@@ -31,7 +31,7 @@ jobs:
     name: Semgrep CE
     runs-on: ubuntu-26.04
     container:
-      image: semgrep/semgrep:1.155.0@sha256:cc869c685dcc0fe497c86258da9f205397d8108e56d21a86082ea4886e52784d
+      image: cgr.dev/chainguard.edu/semgrep:1.190@sha256:e530e8066a65eb9d29aa193935867e1f108ac3817a0a597055911c25b47d51d5
     if: github.actor != 'dependabot[bot]'
     permissions:
       contents: read
